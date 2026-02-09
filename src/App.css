@@ -1,0 +1,46 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.app-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.todo-box {
+  width: 300px;
+  padding: 20px;
+  border: 1px solid #ccc;
+}
+
+input {
+  width: 100%;
+  padding: 6px;
+  margin-bottom: 8px;
+}
+
+button {
+  margin-right: 5px;
+  margin-bottom: 5px;
+}
+
+.filters {
+  margin: 10px 0;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  cursor: pointer;
+  margin-bottom: 5px;
+}
+
+li.done {
+  text-decoration: line-through;
+  color: gray;
+}
